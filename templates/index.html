@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<form action="{{url_for("define_case_post")}}" method="post" class="h-screen flex justify-center items-center">
+    <button type="submit" class="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">
+        Définir un nouveau cas
+    </button>
+</form>
+{% endblock %}
